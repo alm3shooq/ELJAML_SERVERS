@@ -1,7 +1,7 @@
 ​<div align="center">
 
 
-<img src="sandbox:/mnt/data/1000285195.jpg" alt="الشعار" width="200">
+<img src="https://cdn.imagetourls.com/image/GlPvLZ7A.jpg" alt="الشعار" width="200">
 
 
 <h2>ELJAML_SERVERS</h2>
