@@ -2,8 +2,7 @@
 
 <img
 
-src="https://cdn.imagetourls.com/image /G1PvLZ7A.jpg" alt="ELJAML SERVERS" width="200" />
-
+src="https://cdn.imagetourls.com/image/G1PvLZ7A.jpg" alt="ELJAML SERVERS" width="200" />
 </p>
 
 # ELJAML_SERVERS سيرفرات الجمل
