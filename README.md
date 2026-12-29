@@ -1,11 +1,6 @@
-<p align="center">
+<p align="center"><img src="https://cdn .imagetourls.com/image/G1PvLZ7A.jpg" alt="ELJAML SERVERS" width="200"/></p>
 
-<img
-
-src="https://cdn.imagetourls.com/image/G1PvLZ7A.jpg" alt="ELJAML SERVERS" width="200" />
-</p>
-
-# ELJAML_SERVERS سيرفرات الجمل
+## ELJAML_SERVERS سيرفرات الجمل
 
 تطبيق سيرفرات الجمل
 
