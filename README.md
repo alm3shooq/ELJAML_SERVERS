@@ -11,5 +11,4 @@ src="https://cdn.imagetourls.com/image /G1PvLZ7A.jpg" alt="ELJAML SERVERS" width
 تطبيق سيرفرات الجمل
 
 اضغط هنا لتحميل التطبيق ]
-
 (https://www.eljaml.com.ly/eljaml.apk)
