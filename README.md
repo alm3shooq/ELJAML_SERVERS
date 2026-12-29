@@ -3,5 +3,4 @@
 ## ELJAML_SERVERS سيرفرات الجمل
 
 تطبيق سيرفرات الجمل
-
 اضغط هنا لتحميل التطبيق(https://www.eljaml.com.ly/eljaml.apk)
